@@ -1,0 +1,32 @@
+student_id,name,age,gender,grade,math_score,english_score,science_score,enrolled_date,remarks
+100,Jane Smith,16.0,Female,11th,75.0,64.0,66,2022-06-10,Excellent
+101,John Doe,16.0,Male,10th,74.0,95.0,94,2022-10-06,Good
+102,Chris P.,17.0,Male,10th,74.0,64.0,69,2022-06-12,Needs improvement
+103,Jane Smith,16.0,Female,10th,74.0,64.0,62,2022-10-06,Average
+104,Sara O'Neil,16.0,Male,11th,74.0,96.0,64,2022-06-10,Good
+105,Mike O’Reilly,16.0,Female,10th,74.0,64.0,83,2022-06-12,Needs improvement
+106,Ali Khan,17.0,Female,11th,64.0,64.0,75,2022-06-12,Good
+107,Sara O'Neil,17.0,Female,12th,74.0,63.0,62,2022-06-11,Excellent
+108,Mike O’Reilly,16.0,Female,12th,80.0,64.0,89,2022-06-12,Poor
+109,Robert Brown,17.0,Female,12th,74.0,64.0,97,2022-10-06,Needs improvement
+110,Lucy Gray,17.0,Male,11th,65.0,67.0,100,2022-06-12,Excellent
+111,Simran Singh,16.0,Female,11th,74.0,64.0,95,2022-06-10,Average
+112,Patel R.,17.0,Female,11th,74.0,87.0,89,2022-06-10,Poor
+113,Patel R.,17.0,Male,10th,74.0,64.0,98,2022-06-12,Average
+114,Ali Khan,17.0,Male,12th,74.0,91.0,67,2022-06-11,Poor
+115,Lucy Gray,16.0,Female,12th,65.0,91.0,94,2022-06-12,Average
+116,Chris P.,17.0,Female,11th,74.0,64.0,72,2022-06-11,Excellent
+117,Ali Khan,18.0,Male,11th,67.0,74.0,81,2022-06-10,Good
+118,Simran Singh,17.0,Male,10th,100.0,74.0,62,2022-06-11,Average
+119,Patel R.,17.0,Male,11th,73.0,64.0,90,2022-06-12,Good
+120,Sara O'Neil,17.0,Male,10th,74.0,64.0,89,2022-06-10,Average
+121,John Doe,18.0,Female,11th,66.0,72.0,94,2022-10-06,Average
+122,Sara O'Neil,17.0,Male,11th,75.0,64.0,66,2022-06-10,Good
+123,Jane Smith,17.0,Female,11th,74.0,64.0,63,2022-06-12,Excellent
+124,John Doe,18.0,Male,11th,74.0,64.0,91,2022-06-12,Good
+125,Mike O’Reilly,17.0,Male,12th,94.0,80.0,63,2022-10-06,Average
+126,John Doe,17.0,Male,10th,64.0,64.0,67,2022-06-12,Good
+127,Simran Singh,16.0,Female,12th,74.0,76.0,80,2022-06-12,Poor
+128,Sara O'Neil,17.0,Female,11th,74.0,64.0,89,2022-06-10,Average
+129,Patel R.,17.0,Male,11th,74.0,64.0,83,2022-06-11,Average
+129,Patel R.,17.0,Male,11th,74.0,64.0,83,2022-06-11,Average
